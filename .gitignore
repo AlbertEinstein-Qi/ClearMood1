@@ -1,0 +1,61 @@
+# Unity generated directories
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Bb]uild/
+/[Bb]uilds/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Local IDE files
+/.vs/
+/.vscode/
+/.idea/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+.DS_Store
+Thumbs.db
+
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+*.keystore
+*.jks
+*.p12
+*.pfx
+
+# Participant measurements and runtime exports
+/exports/
+/STAI-Score/
+/CBTLogs/
+/PureVRLogs/
+/STAIRecords/
+/AnxietyRatings/
+**/Anxiety4-*.csv
+**/STAI-0-*.csv
+**/STAI-pre-*.csv
+**/STAI-post-*.csv
+**/polar_active_session.csv
+**/polar_rr_rmssd_*.csv
+**/polar_combined_*.csv
+**/polar_vas_*.csv
+**/polar_rr_rmssd_*.png
+**/cbt_*.jsonl
+**/pure_vr_*.jsonl
+
+# Local assistant and editor state
+/.codex/
+/.agents/

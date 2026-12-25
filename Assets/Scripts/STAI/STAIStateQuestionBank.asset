@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b21bcb5862a27d246952c8a5b30137bf, type: 3}
+  m_Name: STAIStateQuestionBank
+  m_EditorClassIdentifier:
+  data:
+    version: STAI-S_COLLEGE_4LEVEL_ZH_2026-10-11_v1
+    sourceReference: 'User-provided 大学生焦虑调查问卷4级.docx: state-anxiety items 1-20,
+      four-level response labels, and reverse-scoring rules.'
+    contentAndScoringVerified: 1
+    stateInstructions: "请根据您“此时此刻”的感受作答。\n请选择最符合您当前感受的选项；受试者填写时无需刻意调整正向题或反向题的答案。"
+    traitInstructions:
+    stateOptions:
+    - 没有或很少时间
+    - 小部分时间
+    - 相当多时间
+    - 绝大部分或全部时间
+    traitOptions: []
+    items:
+    - id: S01
+      scale: 0
+      text: 我感到紧张、焦虑或烦躁。
+      reverseScored: 0
+    - id: S02
+      scale: 0
+      text: 我感到安全。
+      reverseScored: 1
+    - id: S03
+      scale: 0
+      text: 我感到紧张不安。
+      reverseScored: 0
+    - id: S04
+      scale: 0
+      text: 我感到放松。
+      reverseScored: 1
+    - id: S05
+      scale: 0
+      text: 我感到心烦意乱，难以平静。
+      reverseScored: 0
+    - id: S06
+      scale: 0
+      text: 我感到镇定。
+      reverseScored: 1
+    - id: S07
+      scale: 0
+      text: 我容易紧张或着急。
+      reverseScored: 0
+    - id: S08
+      scale: 0
+      text: 我感到无忧无虑。
+      reverseScored: 1
+    - id: S09
+      scale: 0
+      text: 我感到心神不宁。
+      reverseScored: 0
+    - id: S10
+      scale: 0
+      text: 我感到沉着。
+      reverseScored: 1
+    - id: S11
+      scale: 0
+      text: 我感到慌乱。
+      reverseScored: 0
+    - id: S12
+      scale: 0
+      text: 我感到愉快。
+      reverseScored: 1
+    - id: S13
+      scale: 0
+      text: 我感到焦虑。
+      reverseScored: 0
+    - id: S14
+      scale: 0
+      text: 我感到舒适。
+      reverseScored: 1
+    - id: S15
+      scale: 0
+      text: 我感到害怕。
+      reverseScored: 0
+    - id: S16
+      scale: 0
+      text: 我感到安心。
+      reverseScored: 1
+    - id: S17
+      scale: 0
+      text: 我紧张得透不过气。
+      reverseScored: 0
+    - id: S18
+      scale: 0
+      text: 我感到满足。
+      reverseScored: 1
+    - id: S19
+      scale: 0
+      text: 我感到担忧。
+      reverseScored: 0
+    - id: S20
+      scale: 0
+      text: 我感到惬意。
+      reverseScored: 1
